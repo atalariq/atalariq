@@ -6,7 +6,6 @@
   email: "atalariq.dev@outlook.com",
   github: "github.com/atalariq",
   linkedin: "linkedin.com/in/atalariq",
-  phone: "wa.me/62859106987796",
   personal-site: "atalariq.dev",
 
   paper: "a4",
