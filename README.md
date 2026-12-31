@@ -1,6 +1,6 @@
 # Hi, I'm Atalariq
 
-Software engineering student at UGM, Yogyakarta. I work mostly on backend and DevOps. I build with AI agents, but I don't outsource understanding.
+Software engineering student at UGM, Yogyakarta. I work mostly on backend and DevOps. I build with AI agents, and I'm working on understanding what they build.
 
 ## Selected work
 
